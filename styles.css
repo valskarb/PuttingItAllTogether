@@ -1,0 +1,119 @@
+/* Global Styles */
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+  color: #555555;
+  line-height: 1.6;
+}
+
+a {
+  color: #4a90e2;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1, h2 {
+  color: #333333;
+  margin: 0 0 15px 0;
+}
+
+h1 {
+  font-size: 2.8rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 60px 20px 40px 20px;
+}
+
+.hero h2 {
+  font-weight: 500;
+  margin-top: 10px;
+  font-size: 1.5rem;
+  color: #4a90e2;
+}
+
+/* Purpose Section */
+.purpose {
+  background-color: #ffffff;
+  padding: 25px 20px;
+  border-left: 6px solid #4a90e2;
+  border-radius: 6px;
+  margin-bottom: 40px;
+}
+
+/* Concept Map Image */
+.visual-map {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.visual-map img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.visual-map .caption {
+  font-size: 0.95rem;
+  color: #777;
+  margin-top: 10px;
+}
+
+/* Main Sections */
+section {
+  background-color: #ffffff;
+  padding: 25px 20px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* References Section */
+.references ul {
+  padding-left: 20px;
+}
+
+.references li {
+  margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+  }
+}
